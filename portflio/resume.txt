@@ -1,0 +1,15 @@
+ali
+Full-Stack Developer
+
+Summary:
+Experienced developer skilled in JavaScript, React, Node.js, Python. Contact: jeiwgvw@gmail.com
+
+Experience
+- Company — Role (dates)
+- Project — short description
+
+Education
+- School — Degree
+
+Skills
+- JavaScript, React, Node.js, Python, SQL, HTML, CSS

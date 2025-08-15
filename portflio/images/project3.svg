@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <defs>
+    <linearGradient id="g3" x1="0" x2="1">
+      <stop offset="0" stop-color="#10b981"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="8" fill="#f8fafc" />
+  <rect x="28" y="28" width="744" height="424" rx="6" fill="url(#g3)" opacity="0.12" />
+  <text x="400" y="240" font-family="Segoe UI, Arial" font-size="36" fill="#0f172a" text-anchor="middle">Project 3</text>
+  <text x="400" y="280" font-family="Segoe UI, Arial" font-size="14" fill="#6b7280" text-anchor="middle">Python · Flask</text>
+</svg>

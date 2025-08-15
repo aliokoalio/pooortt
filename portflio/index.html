@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>My Portfolio — Full-Stack Developer</title>
+    <meta name="description" content="Personal portfolio showcasing projects, skills and contact information." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home">ali</a>
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light/dark" aria-pressed="false">
+          <span class="thumb" aria-hidden="true"></span>
+          <span class="icon" aria-hidden="true">☀️</span>
+          <span class="sr-only">Toggle theme</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <h1>Full-Stack Developer | Problem Solver</h1>
+            <p>Hi — I'm a developer who builds clean, accessible, and performant web apps.</p>
+            <p><a class="btn" href="#projects">See my work</a> <a class="btn ghost" href="resume.txt" download>Download Resume</a></p>
+          </div>
+          <div class="hero-photo">
+            <img src="images/hero.svg" alt="Professional photo placeholder" />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about container">
+        <h2>About Me</h2>
+        <div class="about-card">
+          <div class="profile-photo">
+            <img src="images/profile.svg" alt="ali — profile avatar" />
+          </div>
+
+          <div class="about-info">
+            <div class="contact-mini">
+              <a class="small muted" href="mailto:jeiwgvw@gmail.com">jeiwgvw@gmail.com</a>
+              <p class="muted">Kenitra · Open to work</p>
+            </div>
+
+            <h3>Hi, I'm ali — Full‑Stack Developer</h3>
+            <p>I build modern web applications with a focus on performance, accessibility and clean design. I enjoy solving hard problems and delivering delightful user experiences.</p>
+
+            <div class="about-badges">
+              <span class="badge">JavaScript</span>
+              <span class="badge">React</span>
+              <span class="badge">Node.js</span>
+              <span class="badge">Python</span>
+              <span class="badge">Docker</span>
+            </div>
+
+            <div style="margin-top:1rem;display:flex;gap:.5rem">
+              <a class="btn" href="#projects">View Projects</a>
+              <a class="btn ghost" href="resume.txt" download>Download Resume</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects container">
+        <h2>Featured Projects</h2>
+        <div class="projects-grid">
+          <!-- Project card (repeat for 3-5 projects) -->
+          <article class="project" data-project='{"title":"Personal Portfolio","tech":["React","Node.js","CSS","Vercel"],"desc":"A modern, responsive personal portfolio showcasing projects, skills, and contact. Built with React and Node.js and styled with modern CSS. ","challenges":"Ensuring fast load times, responsive layouts and accessible interactions (keyboard, screen readers). Optimized images and implemented lazy-loading strategies.","live":"https://your-portfolio.example","link":"https://github.com/your/repo","thumb":"images/project1.svg"}'>
+            <img src="images/project1.svg" alt="Personal Portfolio thumbnail" />
+            <div class="project-body">
+              <h3>Project One</h3>
+              <p>Short description of the project goes here — what it does and why it's useful.</p>
+              <p><a class="link" href="#" data-action="details">Details</a> · <a class="link" href="https://github.com/" target="_blank" rel="noopener">Repo</a></p>
+            </div>
+          </article>
+
+          <article class="project" data-project='{"title":"Discord Bots","tech":["Node.js","discord.js","MongoDB"],"desc":"A set of projects for building and managing Discord bots: automation, interactive commands, and user data handling.","challenges":"Designing flexible commands, handling concurrent events, and securing keys and data.","live":"","link":"https://github.com/your/discord-bots","thumb":"images/project2.svg"}'>
+            <img src="images/project2.svg" alt="Discord bots thumbnail" />
+            <div class="project-body">
+              <h3>Discord Bots</h3>
+              <p>Projects for building robust Discord bots for moderation, commands, and integrations.</p>
+              <p><a class="link" href="#" data-action="details">Details</a> · <a class="link" href="https://github.com/your/discord-bots" target="_blank" rel="noopener">Repo</a></p>
+            </div>
+          </article>
+
+          <article class="project" data-project='{"title":"Project Three","tech":"Python, Flask","desc":"Backend service for ...","link":"https://github.com/your/repo3"}'>
+            <img src="images/project3.svg" alt="Project Three thumbnail" />
+            <div class="project-body">
+              <h3>Project Three</h3>
+              <p>Overview and impact; what problem it solved and the result.</p>
+              <p><a class="link" href="#" data-action="details">Details</a> · <a class="link" href="https://github.com/" target="_blank" rel="noopener">Repo</a></p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="skills container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <article class="skill-card" data-skill="JavaScript" data-level="90">
+            <div class="card-inner">
+              <div class="radial" style="--level:90%">
+                <img src="images/js.svg" alt="JavaScript logo" width="48" height="48" />
+                <span class="radial-label">0%</span>
+              </div>
+              <div class="skill-info">
+                <h4>JavaScript</h4>
+                <p class="muted">ES6+, DOM, async/await</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card" data-skill="React" data-level="85">
+            <div class="card-inner">
+              <div class="radial" style="--level:85%">
+                <img src="images/react.svg" alt="React logo" width="48" height="48" />
+                <span class="radial-label">0%</span>
+              </div>
+              <div class="skill-info">
+                <h4>React</h4>
+                <p class="muted">Hooks, Router, state management</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card" data-skill="Python" data-level="75">
+            <div class="card-inner">
+              <div class="radial" style="--level:75%">
+                <img src="images/python.png" alt="Python logo" width="48" height="48" />
+                <span class="radial-label">0%</span>
+              </div>
+              <div class="skill-info">
+                <h4>Python</h4>
+                <p class="muted">Flask, scripting, data processing</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card" data-skill="Node.js" data-level="80">
+            <div class="card-inner">
+              <div class="radial" style="--level:80%">
+                <img src="images/node.svg" alt="Node.js logo" width="48" height="48" />
+                <span class="radial-label">0%</span>
+              </div>
+              <div class="skill-info">
+                <h4>Node.js</h4>
+                <p class="muted">APIs, Express, tooling</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact container">
+        <h2>Contact</h2>
+        <div class="contact-grid">
+          <form id="contact-form" class="contact-form" novalidate>
+            <label>Full name <input type="text" name="name" required /></label>
+            <label>Email <input type="email" name="email" required /></label>
+            <label>Message <textarea name="message" rows="6" required></textarea></label>
+            <div class="form-actions">
+              <button class="btn" type="submit">Send Message</button>
+              <button class="btn ghost" type="button" id="contact-clear">Clear</button>
+            </div>
+            <div id="form-status" role="status" aria-live="polite" class="form-status"></div>
+          </form>
+
+          <aside class="contact-info">
+            <h3>Get in touch</h3>
+            <p>Email: <a href="mailto:jeiwgvw@gmail.com">jeiwgvw@gmail.com</a></p>
+            <p>GitHub · LinkedIn · Twitter</p>
+            <div class="social">
+              <a class="social-link" href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+              <a class="social-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+              <a class="social-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="Twitter">Twitter</a>
+              <a class="social-link" href="https://www.instagram.com/prvt1tt_alii?igsh=MXBsbnl0MXp4dGV1Mg==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <p class="copyright">© <span id="year"></span> ali</p>
+          <p class="small muted">Email: <a href="mailto:jeiwgvw@gmail.com">jeiwgvw@gmail.com</a></p>
+        </div>
+
+        <nav class="footer-center" aria-label="Footer navigation">
+          <a href="#home">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-right">
+          <div class="social small">
+            <a class="social-link" href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+            <a class="social-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+            <a class="social-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="Twitter">Twitter</a>
+            <a class="social-link" href="https://www.instagram.com/prvt1tt_alii?igsh=MXBsbnl0MXp4dGV1Mg==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+          </div>
+          <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Project detail modal -->
+    <div id="project-modal" class="modal" aria-hidden="true">
+      <div class="modal-panel" role="dialog" aria-modal="true">
+        <button class="modal-close" aria-label="Close">×</button>
+        <div id="project-modal-content"></div>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>

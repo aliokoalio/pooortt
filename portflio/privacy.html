@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Privacy — ali</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">ali</a>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="index.html#home">Home</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main style="padding:2.25rem 0">
+      <div class="container">
+        <div class="project" style="padding:1.25rem;">
+          <div style="display:flex;gap:1rem;align-items:center">
+            <svg width="72" height="72" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" fill="url(#g)" opacity="0.08" />
+              <path d="M7 11c0-2 1.5-3.5 4-3.5s4 1.5 4 3.5" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M7 15c0-1.333 1.5-2.333 4-2.333s4 1 4 2.333" stroke="#06b6d4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div>
+              <h1 style="margin:0 0 .25rem">Privacy & Data</h1>
+              <p class="muted" style="margin:0">Short, clear and privacy-friendly portfolio — what you should know.</p>
+            </div>
+          </div>
+
+          <hr style="margin:1rem 0;border:none;border-top:1px solid var(--glass)" />
+
+          <section aria-labelledby="data-collect">
+            <h3 id="data-collect">What I collect</h3>
+            <p class="muted">This portfolio does not collect personal data by default. The contact form uses your email client (mailto:) so messages are sent from your device to my email directly.</p>
+          </section>
+
+          <section aria-labelledby="analytics" style="margin-top:.75rem">
+            <h3 id="analytics">Analytics & Third parties</h3>
+            <p class="muted">No analytics, trackers, or third-party cookies are included. If you integrate analytics or form services later, they will be documented here.</p>
+          </section>
+
+          <section aria-labelledby="cookies" style="margin-top:.75rem">
+            <h3 id="cookies">Cookies</h3>
+            <p class="muted">This static site may use minimal cookies for theme preferences (light/dark) stored in your browser. No tracking cookies are used.</p>
+          </section>
+
+          <section aria-labelledby="contact-policy" style="margin-top:.75rem">
+            <h3 id="contact-policy">Contact & Requests</h3>
+            <p class="muted">For privacy requests or to request data deletion, email: <a href="mailto:jeiwgvw@gmail.com">jeiwgvw@gmail.com</a>.</p>
+          </section>
+
+          <div style="margin-top:1rem;display:flex;gap:.5rem;align-items:center">
+            <a class="btn" href="index.html">Back to portfolio</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="muted">© <span id="year"></span> ali — privacy focused</p>
+      </div>
+    </footer>
+
+    <script>
+      // small enhancement: prompt to download a simple text policy file
+      document.getElementById('privacy-download')?.addEventListener('click', (e)=>{
+        e.preventDefault();
+        const text = `Privacy Policy for ali\n\nThis site does not collect personal data by default. Contact: jeiwgvw@gmail.com`;
+        const blob = new Blob([text], {type:'text/plain'});
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a'); a.href = url; a.download = 'privacy.txt'; document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+      });
+    </script>
+  </body>
+</html>
